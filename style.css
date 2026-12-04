@@ -1,7 +1,71 @@
 body {
-  background-color: lightblue;
+  background-color: #bfc3ba;
 }
 
-h1 {
-  color: darkblue;
+p {
+  text-align: center;
+  color: #2f2235;
+  font-size: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #60495a;
+  font-size: 50px;
+  color: #2f2235;
+  font-family: Impact;
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+}
+
+nav {
+  background-color: #2f2235;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  padding: 1px;
+}
+
+.nav_links {
+  list-style: none;
+  display: flex;
+  gap: 45px; 
+  font-size: 20px;
+}
+
+.nav_links a:hover {
+  color: #d5bde0;
+  background-color: #4e3a49;
+}
+
+.nav_links a {
+  text-decoration: none;
+  color: #cacaca;
+  padding: 10px;
+  background-color: #60495a;
+  border-radius: 5px;
+}
+
+.non-title-image {
+  padding: 10px;
+  background-color:#60495a;
+  border-radius: 10px;
+}
+
+.centered-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.centered {
+  text-align: center;
+}
+
+.verdana {
+  color: #2a1f2f;
+  font-family: Verdana;
+  background-color: #60495a;
+  padding: 5px;
+  border-radius: 10px;
 }
